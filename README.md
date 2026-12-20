@@ -40,7 +40,7 @@ regarding urban land use suitability in South of France (more details available
 ## References
 
 [1] Billaud *et al.* (2020) [Comprehensive decision-strategy space exploration for efficient territorial planning strategies.](https://www.sciencedirect.com/science/article/pii/S0198971520302490) 
-*Computers, Environment and Urban Systems* 83, 101516.  
+*Computers, Environment and Urban Systems* 83, 101516. [[arXiv](https://arxiv.org/abs/1911.11460)]  
 
 [2] Lenormand M (2018) [Generating OWA weights using truncated distributions.](https://onlinelibrary.wiley.com/doi/full/10.1002/int.21963) 
 *International Journal of Intelligent Systems* 33, 791–801. [[arXiv](https://arxiv.org/abs/1709.04328)]
