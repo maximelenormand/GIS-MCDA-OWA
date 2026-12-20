@@ -54,13 +54,8 @@ Billaud *et al.* (2020) [Comprehensive decision-strategy space exploration for e
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
 
-## Repository mirrors
+## Software Heritage
 
-This repository is mirrored on both GitLab and GitHub. You can access it via the following links:
-
-- **GitLab**: [https://gitlab.com/maximelenormand/gis-mcda-owa](https://gitlab.com/maximelenormand/gis-mcda-owa)  
-- **GitHub**: [https://github.com/maximelenormand/gis-mcda-owa](https://github.com/maximelenormand/gis-mcda-owa)  
-
-The repository is archived in Software Heritage:
+This repository is archived on Software Heritage:
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/maximelenormand/gis-mcda-owa/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/maximelenormand/gis-mcda-owa)
